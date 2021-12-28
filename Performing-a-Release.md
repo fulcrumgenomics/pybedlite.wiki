@@ -8,12 +8,15 @@
 
 ### Publishing to PyPi
 1. **make sure you're on the `main` branch**
-2. remove the `-dev` suffix in the version in the `pyproject.toml` file, for example to bump from `0.0.2-dev` to `0.0.2`: : ```poetry version 0.0.2`
+2. remove the `-dev` suffix in the version in the `pyproject.toml` file, for example to bump from `0.0.2-dev` to `0.0.2`: 
+```
+$ poetry version 0.0.2
+```
 3. build the package with `$ poetry build`
 4. test run `$ poetry publish --dry-run`
 5. publish with `$ poetry publish`
 6. tag the release, and update release notes on github
 7. bump the minor version in the `pyproject.toml` file, for example to bump from `0.0.2` to `0.0.3-dev`:
 ```
-poetry version 0.0.3-dev
+$ poetry version 0.0.3-dev
 ```
